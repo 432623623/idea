@@ -20,7 +20,7 @@ return new class extends Migration
             $table->string('status')->default('pending');
             $table->string('image_path')->nullable();
             $table->json('links')->default('[]');
-            $table->timestamps(); 
+            $table->timestamps();
         });
     }
 
